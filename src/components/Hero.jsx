@@ -37,9 +37,9 @@ export default function Hero() {
                   <ArrowLeftRight size={11} />
                 </button>
               </span>
-              <span className="whitespace-nowrap font-mono text-[10px] font-normal tracking-wide text-[#00BFFF]">
-                Nikil and Nicky seemed like two people. The truth was, one was just everything the other wished he could be.
-              </span>
+              <span className="block max-w-[280px] sm:max-w-xs font-mono text-[10px] font-normal tracking-wide text-[#00BFFF]">
+  Nikil and Nicky seemed like two people. The truth was, one was just everything the other wished he could be.
+</span>
             </span>
           ) : (
             <span className="relative pr-6">
