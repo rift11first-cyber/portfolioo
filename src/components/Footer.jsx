@@ -53,7 +53,7 @@ export default function Footer() {
         <span className="font-mono text-[11px] text-[var(--soft)] whitespace-nowrap">
           © {new Date().getFullYear()} {profile.name}
         </span>
-        <VisitorCounter />
+        
         <LiveClock />
       </div>
     </footer>
