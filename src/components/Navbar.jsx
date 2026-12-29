@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 
 export default function Navbar() {
-  const links = ["About", "Projects", "Research", "Achievements", "Skills", "Contact"];
+  const links = ["About", "Open Source", "Projects", "Research", "Achievements", "Skills", "Contact"];
 
   return (
     <motion.header
@@ -13,11 +13,11 @@ export default function Navbar() {
       <nav className="mx-auto flex h-14 max-w-3xl items-center justify-between px-4 sm:px-6">
         <span aria-hidden className="w-8" />
 
-        <div className="hidden items-center gap-5 sm:flex">
+        <div className="hidden items-center gap-3 sm:flex md:gap-5">
           {links.map((l) => (
             <a
               key={l}
-              href={`#${l.toLowerCase()}`}
+              href={`#${l.toLowerCase().replaceAll(" ", "-")}`}
               className="text-[13px] text-[var(--muted)] transition-colors hover:text-[var(--fg)]"
             >
               {l}

@@ -30,7 +30,18 @@ export const snapshot = [
   { label: "Hackathon Finishes", value: "7" },
 ];
 
+export const contribution = {
+  blurb: "I identified a bug that made OpenCode sessions appear frozen at API usage limits. T3 Code highlighted the fix in its nightly release.",
+  links: [
+    { label: "Merged PR #61693", url: "https://github.com/pingdotgg/t3code/pull/61693" },
+    { label: "Original commit", url: "https://github.com/pingdotgg/t3code/commit/0f30972" },
+    { label: "Nightly release", url: "https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261221.6574" },
+    { label: "CLIProxyAPI fix", url: "https://github.com/linkendr/CLIProxyAPI/pull/49" },
+  ],
+};
+
 export const projects = [
+
   {
   title: "Spidey CLI",
   image: "https://images.unsplash.com/photo-1555099962-4199c345e5dd?w=600&q=80&auto=format&fit=crop",

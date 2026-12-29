@@ -5,7 +5,7 @@ export default function Research() {
   return (
     <Section
       id="research"
-      index="03"
+      index="04"
       title="Research"
       aside={
         <span className="hidden font-mono text-[10px] tracking-wider text-[var(--soft)] sm:inline">

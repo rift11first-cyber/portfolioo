@@ -13,7 +13,7 @@ export default function Skills() {
   return (
     <Section
       id="skills"
-      index="05"
+      index="06"
       title="Tech Stack"
       aside={
         <span className="hidden font-mono text-[10px] tracking-wider text-[var(--soft)] sm:inline">

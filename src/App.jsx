@@ -3,6 +3,7 @@ import { ArrowDownRight } from "lucide-react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
+import OpenSource from "./components/OpenSource";
 import Projects from "./components/Projects";
 import Research from "./components/Research";
 import Achievements from "./components/Achievements";
@@ -28,6 +29,7 @@ export default function App() {
       <main className="relative z-10 mx-auto max-w-3xl px-4 sm:px-6">
         <Hero />
         <About />
+        <OpenSource />
         <Projects />
         <Research />
         <Achievements />

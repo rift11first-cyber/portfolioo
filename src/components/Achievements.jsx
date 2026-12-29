@@ -9,7 +9,7 @@ export default function Achievements() {
   return (
     <Section
       id="achievements"
-      index="04"
+      index="05"
       title="Achievements"
       aside={
         <span className="hidden font-mono text-[10px] tracking-wider text-[var(--soft)] sm:inline">

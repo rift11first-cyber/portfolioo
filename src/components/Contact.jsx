@@ -35,7 +35,7 @@ export default function Contact() {
   return (
     <Section
       id="contact"
-      index="06"
+      index="07"
       title="Contact"
       aside={
         <span className="hidden font-mono text-[10px] tracking-wider text-[var(--soft)] sm:inline">

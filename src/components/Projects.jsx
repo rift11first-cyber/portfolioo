@@ -6,7 +6,7 @@ export default function Projects() {
   return (
     <Section
       id="projects"
-      index="02"
+      index="03"
       title="Projects"
       aside={
         <span className="hidden font-mono text-[10px] tracking-wider text-[var(--soft)] sm:inline">
